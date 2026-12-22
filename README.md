@@ -1,8 +1,8 @@
 # NEMA17CLD (WIP)
 
 <p>
-<img src="images/NEMA CLD TRB.png" width="400" />
-<img src="images/NEMA CLD TRB TSP.png" width="400" />
+<img src="images/NEMA CLD TRB.png" width="300" />
+<img src="images/NEMA CLD TRB TSP.png" width="300" />
 </p>
 
 A "backpack" board for directly controlling a stepper motor.
